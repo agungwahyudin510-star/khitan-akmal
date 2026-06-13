@@ -12,9 +12,9 @@ export function useRSVP(invitationSlug: string) {
     setStatus("loading");
     setError(null);
 
-    const { error: sbError } = await supabase
-      .from("rsvp")
-      .insert({ ...data, invitationSlug });
+   const { error: sbError } = await supabase
+  .from("rsvp")
+  .insert([{ ...data, invitationSlug }] as any);
 
     if (sbError) {
       setError(sbError.message);
