@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --cream: #fdf6e3;
+    --cream-dark: #f5e6c8;
+    --cream-deeper: #ede0c4;
+    --gold: #b8860b;
+    --gold-light: #d4a017;
+    --gold-pale: #f0d080;
+    --brown: #4a3520;
+    --brown-light: #7a5c38;
+    --text-main: #2c1a0e;
+    --text-muted: #8a6a4a;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background-color: var(--cream);
+    color: var(--text-main);
+    font-family: var(--font-body), sans-serif;
+  }
+
+  h1, h2, h3 {
+    font-family: var(--font-display), serif;
+  }
+}
+
+/* =============================================
+   BATIK KAWUNG PATTERN — pure CSS + SVG
+   ============================================= */
+.batik-bg {
+  position: relative;
+  background-color: var(--cream);
+}
+
+.batik-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.12;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cellipse cx='30' cy='15' rx='10' ry='13' fill='none' stroke='%23b8860b' stroke-width='1'/%3E%3Cellipse cx='30' cy='45' rx='10' ry='13' fill='none' stroke='%23b8860b' stroke-width='1'/%3E%3Cellipse cx='15' cy='30' rx='13' ry='10' fill='none' stroke='%23b8860b' stroke-width='1'/%3E%3Cellipse cx='45' cy='30' rx='13' ry='10' fill='none' stroke='%23b8860b' stroke-width='1'/%3E%3Ccircle cx='30' cy='30' r='4' fill='none' stroke='%23b8860b' stroke-width='1'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 0;
+}
+
+.batik-bg > * { position: relative; z-index: 1; }
+
+/* Parang pattern untuk section alternatif */
+.parang-bg {
+  position: relative;
+  background-color: var(--cream-dark);
+}
+
+.parang-bg::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.1;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M0 40 Q10 20 20 0 M20 40 Q30 20 40 0' fill='none' stroke='%23b8860b' stroke-width='1.5'/%3E%3Cpath d='M-10 30 Q0 10 10 -10 M10 50 Q20 30 30 10' fill='none' stroke='%23b8860b' stroke-width='0.8' opacity='0.5'/%3E%3C/svg%3E");
+  pointer-events: none;
+  z-index: 0;
+}
+
+.parang-bg > * { position: relative; z-index: 1; }
+
+/* Gold divider line */
+.gold-line {
+  width: 48px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  margin: 0 auto;
+}
+
+/* Gold border ornament */
+.ornament-border {
+  border: 1px solid var(--gold-pale);
+  position: relative;
+}
+
+.ornament-border::before,
+.ornament-border::after {
+  content: "◆";
+  position: absolute;
+  color: var(--gold);
+  font-size: 10px;
+  top: -7px;
+}
+
+.ornament-border::before { left: 12px; }
+.ornament-border::after  { right: 12px; }
+
+/* Card cream */
+.card-cream {
+  background-color: #fffdf5;
+  border: 1px solid var(--cream-deeper);
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(184, 134, 11, 0.08);
+}
+
+/* Button gold */
+.btn-gold {
+  background-color: var(--gold);
+  color: #fffdf5;
+  font-weight: 600;
+  border-radius: 9999px;
+  padding: 12px 32px;
+  font-size: 14px;
+  letter-spacing: 0.05em;
+  transition: background-color 0.2s;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-gold:hover { background-color: var(--gold-light); }
+
+/* Label tag */
+.label-tag {
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+}
