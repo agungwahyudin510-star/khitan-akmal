@@ -14,7 +14,6 @@ import QuoteSection from "@/components/sections/QuoteSection";
 import ChildSection from "@/components/sections/ChildSection";
 import EventSection from "@/components/sections/EventSection";
 import CountdownSection from "@/components/sections/CountdownSection";
-import GallerySection from "@/components/sections/GallerySection";
 import GiftSection from "@/components/sections/GiftSection";
 import RSVPSection from "@/components/sections/RSVPSection";
 import MessageSection from "@/components/sections/MessageSection";
@@ -47,7 +46,6 @@ export default function InvitationClient({ guestName, slug }: Props) {
       <ChildSection />
       <EventSection />
       <CountdownSection />
-      <GallerySection />
       <GiftSection />
       <RSVPSection slug={slug} />
       <MessageSection />
