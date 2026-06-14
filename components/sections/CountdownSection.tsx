@@ -15,7 +15,7 @@ const units = [
 export default function CountdownSection() {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true, margin: "-80px" });
-  const countdown = useCountdown(EVENTS[0]?.date ?? "");
+  const countdown = useCountdown("2026-08-01T08:00:00");
 
   return (
     <section ref={ref} className="px-6 py-20 text-center batik-bg">

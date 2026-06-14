@@ -23,17 +23,17 @@ export const EVENTS: EventDetail[] = [
     id: "resepsi",
     title: "Walimatul Khitan",
     date: "Sabtu, 1 agustus 2025",
-    time: "10.00 – 14.00 WIB",
+    time: "08.00 – selesai WIB",
     venue: "lapangan bola tunas muda",
     address: "Jl.tanjung mekar(belakang terminal tanjung pura), Karawang",
-    mapsUrl: "https://maps.google.com/?q=-6.3,107.31",
+    mapsUrl: "https://www.google.com/maps/place/Lapangan+Bola+Tunas+Muda+Tanjung+Pura/@-6.2725546,107.2680855,17z/data=!4m6!3m5!1s0x2e6983f90435a561:0x7f1d943908d3c090!8m2!3d-6.2725546!4d107.2706604!16s%2Fg%2F11fp37jpyd?entry=ttu&g_ep=EgoyMDI2MDYxMC4wIKXMDSoASAFQAw%3D%3D",
   },
 ];
 
 export const GIFT_INFO: GiftInfo = {
-  bankName: "Bank BCA",
-  accountNumber: "1234567890",
-  accountHolder: "lorem ipsum",
+  bankName: "Bank mandiri",
+  accountNumber: "011601036478531",
+  accountHolder: "acih winingsih",
   qrisImage: "/images/qris.png",
 };
 
