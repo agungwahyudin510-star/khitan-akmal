@@ -31,7 +31,7 @@ export const EVENTS: EventDetail[] = [
 ];
 
 export const GIFT_INFO: GiftInfo = {
-  bankName: "Bank mandiri",
+  bankName: "Bank bri",
   accountNumber: "011601036478531",
   accountHolder: "acih winingsih",
   qrisImage: "/images/qris.png",
