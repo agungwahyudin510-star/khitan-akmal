@@ -22,7 +22,7 @@ export const EVENTS: EventDetail[] = [
   {
     id: "resepsi",
     title: "Walimatul Khitan",
-    date: "Sabtu, 1 agustus 2025",
+    date: "Sabtu, 1 agustus 2026",
     time: "08.00 – selesai WIB",
     venue: "lapangan bola tunas muda",
     address: "Jl.tanjung mekar(belakang terminal tanjung pura), Karawang",
